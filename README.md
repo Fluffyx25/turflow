@@ -110,4 +110,5 @@ Turflow is intended to remain free for community use. The goal is to make turf d
 
 ## License
 
-A formal open-source license is planned. See the Community commitment section above.
+A formal open-source license is planned. See the Community commitment section above. 
+Yet to be Published
